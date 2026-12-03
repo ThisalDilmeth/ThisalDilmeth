@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=150&color=gradient&section=header&reversal=false&text=Hi+there%21+I%27m+Thisal&textBg=false&fontColor=FFFFFF&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&stroke=FFFFFF&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/>
+![GitHub Repo Banner](https://ghrb.waren.build/render/banner?header=Hi+There%21+I%27m+Thisal.&bg=00000000&color=0FBF3E&headerfont=Geist+Pixel&support=true&watermarkpos=bottom-right)
 
 I’m a Software Engineering undergraduate at Curtin University Colombo and Developer Lead at the Programming Club. I enjoy building useful software, learning how systems work, and turning ideas into projects, from web apps to cloud deployments.
 I’m currently exploring frontend/backend development and DevOps. Feel free to check out my projects or connect!
